@@ -1,4 +1,4 @@
-﻿//Erica Cristina Silva Chagas
+﻿// Erica Cristina Silva Chagas
 
 namespace AcademiaDoZe.Presentation.AppMaui
 {

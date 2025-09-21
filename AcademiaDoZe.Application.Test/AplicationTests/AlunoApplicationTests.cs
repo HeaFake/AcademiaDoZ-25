@@ -41,7 +41,7 @@ namespace AcademiaDoZe._Application.Tests.AplicationTests
                 {
                     Nome = "Aluno Teste",
                     Cpf = cpfUnico,
-                    DataNascimento = new DateOnly(2000, 1, 1),
+                    DataNascimento = new DateOnly(1999, 1, 1),
                     Telefone = "54912345678",
                     Email = "aluno.teste@email.com",
                     Endereco = logradouro,
