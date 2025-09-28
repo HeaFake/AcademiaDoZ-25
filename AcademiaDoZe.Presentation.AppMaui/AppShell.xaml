@@ -10,13 +10,28 @@ Title="Academia do Zé">
 -->
     <FlyoutItem Title="Dashboard">
         <!-- Icon="home_icon.png" -->
+
+        <FlyoutItem.Icon>
+            <FontImageSource FontFamily="MaterialIcons" Glyph="&#xe88a;" Color="{StaticResource Secondary}"  />
+        </FlyoutItem.Icon>
+
         <ShellContent ContentTemplate="{DataTemplate views:DashboardListPage}" Route="dashboard" />
     </FlyoutItem>
     <FlyoutItem Title="Logradouros">
         <!-- Icon="location_icon.png" -->
+        <FlyoutItem.Icon>
+            <FontImageSource FontFamily="MaterialIcons" Glyph="&#xe7f1;" Color="{StaticResource Secondary}"  />
+        </FlyoutItem.Icon>
+        
         <ShellContent ContentTemplate="{DataTemplate views:LogradouroListPage}" Route="logradouros" />
     </FlyoutItem>
+    
     <FlyoutItem Title="Configurações">
+
+        <FlyoutItem.Icon>
+            <FontImageSource FontFamily="MaterialIcons" Glyph="&#xe8b8;" Color="{StaticResource Secondary}" />
+        </FlyoutItem.Icon>
+        
         <ShellContent ContentTemplate="{DataTemplate views:ConfigPage}" Route="configuracoes"/>
     </FlyoutItem>
     <!--
